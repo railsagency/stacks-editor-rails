@@ -1,0 +1,36 @@
+{
+  "name": "@yourusername/stacks-editor-rails",
+  "version": "0.1.0",
+  "description": "Stacks Editor - A rich text editor for Rails ActionText based on Stack Overflow's Stacks Editor.",
+  "module": "app/assets/javascript/stacks-editor.js",
+  "type": "module",
+  "exports": "./app/assets/javascript/stacks-editor.js",
+  "files": [
+    "app/assets/javascript"
+  ],
+  "repository": "https://github.com/yourusername/stacks-editor-rails.git",
+  "author": "Daniel Rice",
+  "license": "MIT",
+  "devDependencies": {
+    "@rollup/plugin-node-resolve": "^16.0.1",
+    "@rollup/plugin-terser": "^0.4.4",
+    "rollup": "^4.44.1",
+    "rollup-plugin-gzip": "^4.1.1"
+  },
+  "scripts": {
+    "build": "rollup -c",
+    "watch": "rollup -wc"
+  },
+  "dependencies": {
+    "@stackoverflow/stacks-editor": "^0.15.3",
+    "@stackoverflow/stacks": "^latest"
+  },
+  "peerDependencies": {
+    "@rails/activestorage": "^7.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@rails/activestorage": {
+      "optional": true
+    }
+  }
+}

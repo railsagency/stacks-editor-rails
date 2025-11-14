@@ -1,0 +1,19 @@
+/.bundle/
+/doc/
+/log/*.log
+/pkg/
+/tmp/
+/node_modules/
+*.log
+.DS_Store
+.env
+.env.local
+*.swp
+*.swo
+*~
+
+# Built JavaScript files
+/app/assets/javascript/*.js
+/app/assets/javascript/*.js.br
+/app/assets/javascript/*.js.gz
+

@@ -1,0 +1,14 @@
+/*
+ * Stacks Editor editor styles
+ * Styles for the editor interface itself
+ */
+
+stacks-editor {
+  display: block;
+  min-height: 200px;
+}
+
+stacks-editor[data-stacks-editor-initialized="true"] {
+  /* Editor is initialized */
+}
+
